@@ -1,2 +1,2 @@
 # Java_Refresher
-Java Refresher
+Refreshing and Updating Personal Java skills
